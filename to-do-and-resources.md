@@ -8,9 +8,9 @@ Welcome to the proj_majesty wiki!
 * stworzyć klasy(*.h) i je okomentować
 
 
--graphviz - narzędzie do tworzenia diagramów, przydatne do tworzenia schematów klas http://www.graphviz.org/
--sudafed - na katar(6 tabletek wieczorem, nie jeść przed)
--https://www.syncfusion.com/resources/techportal/ebooks/cplusplus - księgi
+* -graphviz - narzędzie do tworzenia diagramów, przydatne do tworzenia schematów klas http://www.graphviz.org/
+* -sudafed - na katar(6 tabletek wieczorem, nie jeść przed)
+* -https://www.syncfusion.com/resources/techportal/ebooks/cplusplus - księgi
 
 //też przydatne
 http://www.gnuplotting.org - rysowanie wykresów
