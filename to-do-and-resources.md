@@ -1,11 +1,11 @@
 Welcome to the proj_majesty wiki!
 
 
--znaczniki dokumentowania kodu 
--zainstalować doxygen 
--stworzyć plik konfiguracyjny 
--spróbować wygenerować dokumentację
--stworzyć klasy(*.h) i je okomentować
+* znaczniki dokumentowania kodu 
+* zainstalować doxygen 
+* stworzyć plik konfiguracyjny 
+* spróbować wygenerować dokumentację
+* stworzyć klasy(*.h) i je okomentować
 
 
 -graphviz - narzędzie do tworzenia diagramów, przydatne do tworzenia schematów klas http://www.graphviz.org/
